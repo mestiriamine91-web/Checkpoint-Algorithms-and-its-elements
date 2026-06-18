@@ -1,0 +1,17 @@
+ALGORITHM chekpoints
+VAR
+   st:STRING
+   NV:=0
+   NW:=1
+   NC:=0
+BEGIN
+    read(st)
+   FOR NC FROM 0 TO sv.lenth-1 STEP 1 DO
+    if (st[NC] == " ") THEN
+        NW:= NW + 1
+    ELSE-IF (st[NC] == ("a")("o")("i")("n")) THEN
+        NV:= NV + 1
+    write(NC) 
+    write(NW)  
+    write(NV)     
+END
